@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ingresos y Gastos - Zagga Volley</title>
+    <link rel="stylesheet" href="css_zagga_club/css_panel.css">
+</head>
+<body>
+
+    <!-- MENÚ LATERAL (igual en todas las páginas) -->
+    <aside class="menu">
+        <img src="imagenes_zagga/zagga.png" alt="Logo Zagga Volley" class="logo-menu">
+        <ul>
+            <li><a href="index.html">Dashboard General</a></li>
+            <li><a href="inscripciones.html">Inscripciones de Jugadores</a></li>
+            <li><a href="pagos.html">Control de Pagos y Mensualidades</a></li>
+            <li><a href="asistencias.html">Registro de Asistencias</a></li>
+            <li><a href="inventario.html">Inventario e Implementos</a></li>
+            <li><a href="finanzas.html" class="activo">Ingresos y Gastos</a></li>
+            <li><a href="entrenadores.html">Entrenadores</a></li>
+            <li><a href="reportes.html">Reportes y Cartera</a></li>
+            <li><a href="iniciar_sesion.html" class="cerrar-sesion">Cerrar Sesión</a></li>
+        </ul>
+    </aside>
+
+    <!-- CONTENIDO (cambia en cada página) -->
+    <main>
+        <div class="barra">
+            <div><strong>Bienvenido, Administrador</strong><br><small>Zagga Volley Club · Panel de control</small></div>
+            <span>🏐</span>
+        </div>
+        <h1>Ingresos y Gastos</h1>
+        <div class="tarjetas">
+            <div class="tarjeta">Ingresos del mes <span class="ingreso">$ 2.400.000</span></div>
+            <div class="tarjeta">Gastos del mes <span class="gasto">$ 850.000</span></div>
+            <div class="tarjeta">Balance <span>$ 1.550.000</span></div>
+        </div>
+        <section class="panel">
+            <h2>Registrar movimiento</h2>
+            <form action="#" method="post" class="fila">
+                <div class="campo"><label for="tipo">Tipo</label><select id="tipo"><option>Ingreso</option><option>Gasto</option></select></div>
+                <div class="campo"><label for="con">Concepto</label><input type="text" id="con" required></div>
+                <div class="campo"><label for="val">Valor</label><input type="number" id="val" required></div>
+                <div class="campo"><label for="fec">Fecha</label><input type="date" id="fec" required></div>
+                <button type="submit">Guardar</button>
+            </form>
+        </section>
+        <section class="panel">
+            <h2>Movimientos recientes</h2>
+            <table>
+                <tr><th>Fecha</th><th>Tipo</th><th>Concepto</th><th>Valor</th></tr>
+                <tr><td>01/11</td><td><span class='ingreso'>Ingreso</span></td><td>Mensualidades</td><td>$ 2.400.000</td></tr>
+                <tr><td>05/11</td><td><span class='gasto'>Gasto</span></td><td>Compra de balones</td><td>$ 450.000</td></tr>
+                <tr><td>10/11</td><td><span class='gasto'>Gasto</span></td><td>Arriendo de cancha</td><td>$ 400.000</td></tr>
+            </table>
+        </section>
+        <footer class="pie">© Zagga Volley Club · Proyecto formativo</footer>
+    </main>
+
+</body>
+</html>

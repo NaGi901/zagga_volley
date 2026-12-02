@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro de Asistencias - Zagga Volley</title>
+    <link rel="stylesheet" href="css_zagga_club/css_panel.css">
+</head>
+<body>
+
+    <!-- MENÚ LATERAL (igual en todas las páginas) -->
+    <aside class="menu">
+        <img src="imagenes_zagga/logo_zagga.png" alt="Logo Zagga Volley" class="logo-menu">
+        <ul>
+            <li><a href="index.html">Dashboard General</a></li>
+            <li><a href="inscripciones.html">Inscripciones de Jugadores</a></li>
+            <li><a href="pagos.html">Control de Pagos y Mensualidades</a></li>
+            <li><a href="asistencias.html" class="activo">Registro de Asistencias</a></li>
+            <li><a href="inventario.html">Inventario e Implementos</a></li>
+            <li><a href="finanzas.html">Ingresos y Gastos</a></li>
+            <li><a href="entrenadores.html">Entrenadores</a></li>
+            <li><a href="reportes.html">Reportes y Cartera</a></li>
+            <li><a href="iniciar_sesion.html" class="cerrar-sesion">Cerrar Sesión</a></li>
+        </ul>
+    </aside>
+
+    <!-- CONTENIDO (cambia en cada página) -->
+    <main>
+        <div class="barra">
+            <div><strong>Bienvenido, Administrador</strong><br><small>Zagga Volley Club · Panel de control</small></div>
+            <span>🏐</span>
+        </div>
+        <h1>Registro de Asistencias</h1>
+        <section class="panel">
+            <h2>Entrenamiento</h2>
+            <form action="#" method="post">
+                <div class="fila">
+                    <div class="campo"><label for="fecha">Fecha</label><input type="date" id="fecha" required></div>
+                    <div class="campo"><label for="cat">Categoría</label><select id="cat"><option>Infantil</option><option>Juvenil</option><option>Mayores</option></select></div>
+                </div>
+                <br>
+            <table>
+                <tr><th>Jugador</th><th>Asistió</th></tr>
+                <tr><td>Laura Gómez</td><td><input type="checkbox" checked></td></tr>
+                <tr><td>Camilo Rojas</td><td><input type="checkbox" checked></td></tr>
+                <tr><td>Valentina Cruz</td><td><input type="checkbox"></td></tr>
+                <tr><td>Andrés Mora</td><td><input type="checkbox" checked></td></tr>
+            </table>
+                <br>
+                <button type="submit">Guardar asistencia</button>
+            </form>
+        </section>
+        <footer class="pie">© Zagga Volley Club · Proyecto formativo</footer>
+    </main>
+
+</body>
+</html>

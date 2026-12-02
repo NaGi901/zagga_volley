@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard General - Zagga Volley</title>
+    <link rel="stylesheet" href="css_zagga_club/css_panel.css">
+</head>
+<body>
+
+    <!-- MENÚ LATERAL (igual en todas las páginas) -->
+    <aside class="menu">
+        <img src="imagenes_zagga/zagga.png" alt="Logo Zagga Volley" class="logo-menu">
+        <ul>
+            <li><a href="index.html" class="activo">Dashboard General</a></li>
+            <li><a href="inscripciones.html">Inscripciones de Jugadores</a></li>
+            <li><a href="pagos.html">Control de Pagos y Mensualidades</a></li>
+            <li><a href="asistencias.html">Registro de Asistencias</a></li>
+            <li><a href="inventario.html">Inventario e Implementos</a></li>
+            <li><a href="finanzas.html">Ingresos y Gastos</a></li>
+            <li><a href="entrenadores.html">Entrenadores</a></li>
+            <li><a href="reportes.html">Reportes y Cartera</a></li>
+            <li><a href="iniciar_sesion.html" class="cerrar-sesion">Cerrar Sesión</a></li>
+        </ul>
+    </aside>
+
+    <!-- CONTENIDO (cambia en cada página) -->
+    <main>
+        <div class="barra">
+            <div><strong>Bienvenido, Administrador</strong><br><small>Zagga Volley Club · Panel de control</small></div>
+            <span>🏐</span>
+        </div>
+        <h1>Dashboard General</h1>
+        <div class="tarjetas">
+            <div class="tarjeta">Jugadores activos <span>48</span></div>
+            <div class="tarjeta">Pagos del mes <span>$ 2.400.000</span></div>
+            <div class="tarjeta">Asistencia promedio <span>87%</span></div>
+            <div class="tarjeta">Implementos disponibles <span>35</span></div>
+        </div>
+        <section class="panel">
+            <h2>Alertas</h2>
+            <p class="alerta roja">2 jugadores tienen la mensualidad de noviembre pendiente.</p>
+            <p class="alerta">Quedan pocos conos en el inventario (20 unidades, estado regular).</p>
+        </section>
+        <section class="panel">
+            <h2>Próximos entrenamientos</h2>
+            <table>
+                <tr><th>Día</th><th>Hora</th><th>Categoría</th><th>Entrenador</th></tr>
+                <tr><td>Lunes</td><td>5:00 pm</td><td>Infantil</td><td>Carlos Ramírez</td></tr>
+                <tr><td>Miércoles</td><td>6:00 pm</td><td>Juvenil</td><td>Marta Díaz</td></tr>
+                <tr><td>Viernes</td><td>7:00 pm</td><td>Mayores</td><td>Carlos Ramírez</td></tr>
+            </table>
+        </section>
+        <section class="panel">
+            <h2>Últimos pagos registrados</h2>
+            <table>
+                <tr><th>Jugador</th><th>Mes</th><th>Valor</th><th>Estado</th></tr>
+                <tr><td>Laura Gómez</td><td>Noviembre</td><td>$ 50.000</td><td><span class="ok">Pagado</span></td></tr>
+                <tr><td>Camilo Rojas</td><td>Noviembre</td><td>$ 50.000</td><td><span class="pendiente">Pendiente</span></td></tr>
+                <tr><td>Valentina Cruz</td><td>Noviembre</td><td>$ 50.000</td><td><span class="ok">Pagado</span></td></tr>
+            </table>
+        </section>
+        <footer class="pie">© Zagga Volley Club · Proyecto formativo</footer>
+    </main>
+
+</body>
+</html>

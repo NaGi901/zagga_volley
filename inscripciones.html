@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscripciones de Jugadores - Zagga Volley</title>
+    <link rel="stylesheet" href="css_zagga_club/css_panel.css">
+</head>
+<body>
+
+    <!-- MENÚ LATERAL (igual en todas las páginas) -->
+    <aside class="menu">
+        <img src="imagenes_zagga/zagga.png" alt="Logo Zagga Volley" class="logo-menu">
+        <ul>
+            <li><a href="index.html">Dashboard General</a></li>
+            <li><a href="inscripciones.html" class="activo">Inscripciones de Jugadores</a></li>
+            <li><a href="pagos.html">Control de Pagos y Mensualidades</a></li>
+            <li><a href="asistencias.html">Registro de Asistencias</a></li>
+            <li><a href="inventario.html">Inventario e Implementos</a></li>
+            <li><a href="finanzas.html">Ingresos y Gastos</a></li>
+            <li><a href="entrenadores.html">Entrenadores</a></li>
+            <li><a href="reportes.html">Reportes y Cartera</a></li>
+            <li><a href="iniciar_sesion.html" class="cerrar-sesion">Cerrar Sesión</a></li>
+        </ul>
+    </aside>
+
+    <!-- CONTENIDO (cambia en cada página) -->
+    <main>
+        <div class="barra">
+            <div><strong>Bienvenido, Administrador</strong><br><small>Zagga Volley Club · Panel de control</small></div>
+            <span>🏐</span>
+        </div>
+        <h1>Inscripciones de Jugadores</h1>
+        <section class="panel">
+            <h2>Inscribir jugador</h2>
+            <form action="#" method="post" class="fila">
+                <div class="campo"><label for="n">Nombre completo</label><input type="text" id="n" required></div>
+                <div class="campo"><label for="doc">Documento</label><input type="text" id="doc" required></div>
+                <div class="campo"><label for="nac">Fecha de nacimiento</label><input type="date" id="nac" required></div>
+                <div class="campo"><label for="cat">Categoría</label><select id="cat"><option>Infantil</option><option>Juvenil</option><option>Mayores</option></select></div>
+                <div class="campo"><label for="acu">Acudiente</label><input type="text" id="acu"></div>
+                <div class="campo"><label for="tel">Teléfono</label><input type="tel" id="tel"></div>
+                <button type="submit">Inscribir</button>
+            </form>
+        </section>
+        <section class="panel">
+            <h2>Jugadores inscritos</h2>
+            <table>
+                <tr><th>Nombre</th><th>Categoría</th><th>Acudiente</th><th>Teléfono</th><th>Estado</th></tr>
+                <tr><td>Laura Gómez</td><td>Juvenil</td><td>María Gómez</td><td>300 111 2233</td><td><span class="ok">Activo</span></td></tr>
+                <tr><td>Camilo Rojas</td><td>Infantil</td><td>Pedro Rojas</td><td>300 444 5566</td><td><span class="ok">Activo</span></td></tr>
+                <tr><td>Valentina Cruz</td><td>Mayores</td><td>—</td><td>300 777 8899</td><td><span class="ok">Activo</span></td></tr>
+                <tr><td>Andrés Mora</td><td>Juvenil</td><td>Luisa Mora</td><td>300 222 3344</td><td><span class="pendiente">Inactivo</span></td></tr>
+            </table>
+        </section>
+        <footer class="pie">© Zagga Volley Club · Proyecto formativo</footer>
+    </main>
+
+</body>
+</html>

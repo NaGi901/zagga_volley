@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Entrenadores - Zagga Volley</title>
+    <link rel="stylesheet" href="css_zagga_club/css_panel.css">
+</head>
+<body>
+
+    <!-- MENÚ LATERAL (igual en todas las páginas) -->
+    <aside class="menu">
+        <img src="imagenes_zagga/zagga.png" alt="Logo Zagga Volley" class="logo-menu">
+        <ul>
+            <li><a href="index.html">Dashboard General</a></li>
+            <li><a href="inscripciones.html">Inscripciones de Jugadores</a></li>
+            <li><a href="pagos.html">Control de Pagos y Mensualidades</a></li>
+            <li><a href="asistencias.html">Registro de Asistencias</a></li>
+            <li><a href="inventario.html">Inventario e Implementos</a></li>
+            <li><a href="finanzas.html">Ingresos y Gastos</a></li>
+            <li><a href="entrenadores.html" class="activo">Entrenadores</a></li>
+            <li><a href="reportes.html">Reportes y Cartera</a></li>
+            <li><a href="iniciar_sesion.html" class="cerrar-sesion">Cerrar Sesión</a></li>
+        </ul>
+    </aside>
+
+    <!-- CONTENIDO (cambia en cada página) -->
+    <main>
+        <div class="barra">
+            <div><strong>Bienvenido, Administrador</strong><br><small>Zagga Volley Club · Panel de control</small></div>
+            <span>🏐</span>
+        </div>
+        <h1>Entrenadores</h1>
+        <section class="panel">
+            <h2>Registrar entrenador</h2>
+            <form action="#" method="post" class="fila">
+                <div class="campo"><label for="n">Nombre completo</label><input type="text" id="n" required></div>
+                <div class="campo"><label for="c">Correo</label><input type="email" id="c" required></div>
+                <div class="campo"><label for="t">Teléfono</label><input type="tel" id="t"></div>
+                <div class="campo"><label for="k">Categoría a cargo</label><select id="k"><option>Infantil</option><option>Juvenil</option><option>Mayores</option></select></div>
+                <button type="submit">Registrar</button>
+            </form>
+        </section>
+        <section class="panel">
+            <h2>Entrenadores del club</h2>
+            <table>
+                <tr><th>Nombre</th><th>Correo</th><th>Categoría</th><th>Estado</th></tr>
+                <tr><td>Carlos Ramírez</td><td>carlos@zagga.com</td><td>Infantil y Mayores</td><td><span class="ok">Activo</span></td></tr>
+                <tr><td>Marta Díaz</td><td>marta@zagga.com</td><td>Juvenil</td><td><span class="ok">Activo</span></td></tr>
+            </table>
+        </section>
+        <footer class="pie">© Zagga Volley Club · Proyecto formativo</footer>
+    </main>
+
+</body>
+</html>

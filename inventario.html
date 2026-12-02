@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inventario e Implementos - Zagga Volley</title>
+    <link rel="stylesheet" href="css_zagga_club/css_panel.css">
+</head>
+<body>
+
+    <!-- MENÚ LATERAL (igual en todas las páginas) -->
+    <aside class="menu">
+        <img src="imagenes_zagga/zagga.png" alt="Logo Zagga Volley" class="logo-menu">
+        <ul>
+            <li><a href="index.html">Dashboard General</a></li>
+            <li><a href="inscripciones.html">Inscripciones de Jugadores</a></li>
+            <li><a href="pagos.html">Control de Pagos y Mensualidades</a></li>
+            <li><a href="asistencias.html">Registro de Asistencias</a></li>
+            <li><a href="inventario.html" class="activo">Inventario e Implementos</a></li>
+            <li><a href="finanzas.html">Ingresos y Gastos</a></li>
+            <li><a href="entrenadores.html">Entrenadores</a></li>
+            <li><a href="reportes.html">Reportes y Cartera</a></li>
+            <li><a href="iniciar_sesion.html" class="cerrar-sesion">Cerrar Sesión</a></li>
+        </ul>
+    </aside>
+
+    <!-- CONTENIDO (cambia en cada página) -->
+    <main>
+        <div class="barra">
+            <div><strong>Bienvenido, Administrador</strong><br><small>Zagga Volley Club · Panel de control</small></div>
+            <span>🏐</span>
+        </div>
+        <h1>Inventario e Implementos</h1>
+        <section class="panel">
+            <h2>Agregar implemento</h2>
+            <form action="#" method="post" class="fila">
+                <div class="campo"><label for="item">Implemento</label><input type="text" id="item" placeholder="Ej: Balones" required></div>
+                <div class="campo"><label for="cant">Cantidad</label><input type="number" id="cant" required></div>
+                <div class="campo"><label for="est">Estado</label><select id="est"><option>Bueno</option><option>Regular</option><option>Dañado</option></select></div>
+                <button type="submit">Agregar</button>
+            </form>
+        </section>
+        <section class="panel">
+            <h2>Implementos del club</h2>
+            <table>
+                <tr><th>Implemento</th><th>Cantidad</th><th>Estado</th></tr>
+                <tr><td>Balones</td><td>15</td><td><span class="ok">Bueno</span></td></tr>
+                <tr><td>Redes</td><td>3</td><td><span class="ok">Bueno</span></td></tr>
+                <tr><td>Conos</td><td>20</td><td><span class="pendiente">Regular</span></td></tr>
+                <tr><td>Petos</td><td>12</td><td><span class="ok">Bueno</span></td></tr>
+            </table>
+        </section>
+        <footer class="pie">© Zagga Volley Club · Proyecto formativo</footer>
+    </main>
+
+</body>
+</html>
