@@ -1,0 +1,267 @@
+/* Colores en un solo lugar: si quieres cambiar el tema, edita aquí */
+:root {
+    --azul: #0b3d91;
+    --naranja: #ff8a00;
+    --claro: #f4f7fb;
+    --texto: #222;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth; /* al tocar un enlace del menú, baja suave */
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--texto);
+    background: #fff;
+}
+
+/* ---------- Barra de navegación ---------- */
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 14px 30px;
+    background: var(--azul);
+}
+
+.marca {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #fff;
+    font-size: 20px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* Recorta el logo en círculo (el original viene con fondo gris claro) */
+.logo-circulo {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.logo-circulo img {
+    width: 100%;
+    height: 100%;
+    transform: scale(1.4);
+}
+
+.navbar nav a {
+    margin-left: 18px;
+    color: #fff;
+    text-decoration: none;
+}
+
+.navbar nav a:hover {
+    color: var(--naranja);
+}
+
+.navbar .boton-nav {
+    padding: 8px 16px;
+    background: var(--naranja);
+    color: #111;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+.navbar .boton-nav:hover {
+    color: #fff;
+    background: #e67a00;
+}
+
+/* ---------- Portada ---------- */
+.hero {
+    padding: 90px 20px;
+    text-align: center;
+    color: #fff;
+    background: linear-gradient(135deg, var(--azul), #1e6fe0);
+}
+
+.hero h1 {
+    margin: 0 0 15px;
+    font-size: 42px;
+}
+
+.hero p {
+    max-width: 620px;
+    margin: 0 auto 30px;
+    font-size: 18px;
+    line-height: 1.5;
+}
+
+/* ---------- Botones ---------- */
+.boton {
+    display: inline-block;
+    margin: 5px;
+    padding: 12px 26px;
+    background: var(--naranja);
+    color: #111;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 25px;
+}
+
+.boton:hover {
+    background: #e67a00;
+}
+
+.boton-claro {
+    background: transparent;
+    border: 2px solid #fff;
+}
+
+.boton-claro:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+/* ---------- Secciones y tarjetas ---------- */
+.seccion {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.seccion-gris {
+    background: var(--claro);
+}
+
+.seccion h2 {
+    margin: 0 0 35px;
+    font-size: 30px;
+    color: var(--azul);
+}
+
+.tarjetas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 22px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.tarjetas-dos {
+    max-width: 700px;
+}
+
+.tarjeta {
+    text-align: left;
+    padding: 28px 22px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.12);
+}
+
+.tarjeta:hover {
+    transform: translateY(-4px);
+}
+
+.icono {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 10px;
+    background: #e8efff;
+    color: var(--azul);
+    font-weight: bold;
+}
+
+.tarjeta h3 {
+    margin: 12px 0 8px;
+    color: var(--azul);
+}
+
+.tarjeta p {
+    margin: 0;
+    line-height: 1.4;
+}
+
+/* ---------- Llamado a registrarse ---------- */
+.cta {
+    padding: 60px 20px;
+    text-align: center;
+    color: #fff;
+    background: var(--azul);
+}
+
+.cta h2 {
+    margin: 0 0 10px;
+}
+
+.cta p {
+    margin: 0 0 20px;
+}
+
+/* ---------- Pie de página ---------- */
+.pie {
+    padding: 18px;
+    text-align: center;
+    color: #fff;
+    background: #082a63;
+    font-size: 14px;
+}
+
+.pie p {
+    margin: 0;
+}
+
+/* ---------- Carrusel de fotos en la portada (solo CSS) ---------- */
+.hero {
+    position: relative;
+    overflow: hidden;
+}
+
+/* el texto y los botones quedan por encima de las fotos */
+.hero > *:not(.hero-fondo) {
+    position: relative;
+    z-index: 1;
+}
+
+.hero-fondo {
+    position: absolute;
+    inset: 0;
+}
+
+/* capa azul transparente para que el texto se lea */
+.hero-fondo::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(11, 61, 145, 0.6);
+}
+
+.slide {
+    position: absolute;
+    inset: 0;
+    background-size: cover;
+    background-position: center;
+    opacity: 0;
+    animation: fundido 24s infinite; /* 4 fotos x 6 segundos */
+}
+
+.s1 { background-image: url("../imagenes_zagga/fondo1.jpg"); animation-delay: 0s; }
+.s2 { background-image: url("../imagenes_zagga/fondo2.jpg"); animation-delay: 6s; }
+.s3 { background-image: url("../imagenes_zagga/fondo3.jpg"); animation-delay: 12s; }
+.s4 { background-image: url("../imagenes_zagga/fondo4.jpg"); animation-delay: 18s; }
+
+@keyframes fundido {
+    0%   { opacity: 0; }
+    5%   { opacity: 1; }
+    25%  { opacity: 1; }
+    30%  { opacity: 0; }
+    100% { opacity: 0; }
+}

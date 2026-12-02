@@ -1,0 +1,49 @@
+/* Estilos del panel de Zagga Volley Club (menú lateral + contenido) */
+:root { --negro: #111; --amarillo: #f5c518; --gris: #f1f3f6; --verde: #2e9e5b; --naranja: #e67a00; }
+* { box-sizing: border-box; }
+body { margin: 0; display: flex; min-height: 100vh; font-family: Arial, Helvetica, sans-serif; background: var(--gris); color: #222; }
+
+/* ---------- Menú lateral ---------- */
+.menu { width: 250px; flex-shrink: 0; padding: 20px 0; background: var(--negro); }
+.logo-menu { display: block; width: 150px; margin: -20px auto 0; clip-path: circle(36%); }
+.menu ul { margin: 0; padding: 0; list-style: none; }
+.menu a { display: block; padding: 14px 24px; color: #ddd; text-decoration: none; border-left: 4px solid transparent; }
+.menu a:hover { background: #222; color: #fff; }
+.menu a.activo { background: #222; color: var(--amarillo); border-left-color: var(--amarillo); font-weight: bold; }
+.menu a.cerrar-sesion { margin-top: 30px; color: #ff7676; }
+
+/* ---------- Contenido ---------- */
+main { flex: 1; padding: 30px; min-width: 0; }
+h1 { margin: 0 0 25px; }
+h2 { margin: 0 0 15px; font-size: 18px; }
+.panel { margin-bottom: 25px; padding: 22px; background: #fff; border-radius: 10px; box-shadow: 0 1px 6px rgba(0,0,0,.12); overflow-x: auto; }
+.tarjetas { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 18px; margin-bottom: 25px; }
+.tarjeta { padding: 20px; background: #fff; border-radius: 10px; border-top: 5px solid var(--amarillo); box-shadow: 0 1px 6px rgba(0,0,0,.12); }
+.tarjeta span { display: block; font-size: 28px; font-weight: bold; }
+
+/* ---------- Tablas ---------- */
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: 10px 12px; text-align: left; border-bottom: 1px solid #e3e3e3; }
+th { background: var(--negro); color: var(--amarillo); }
+.ok, .pendiente { padding: 3px 10px; border-radius: 12px; color: #fff; font-size: 13px; }
+.ok { background: var(--verde); }
+.pendiente { background: var(--naranja); }
+
+/* ---------- Formularios ---------- */
+.fila { display: flex; flex-wrap: wrap; gap: 15px; align-items: flex-end; }
+.campo { display: flex; flex-direction: column; flex: 1; min-width: 160px; }
+.campo label { margin-bottom: 5px; font-weight: bold; font-size: 14px; }
+input, select { padding: 9px; border: 1px solid #bbb; border-radius: 6px; font-size: 14px; }
+button { padding: 10px 22px; border: none; border-radius: 6px; background: var(--amarillo); color: var(--negro); font-weight: bold; cursor: pointer; }
+button:hover { background: #dcae0c; }
+@media (max-width: 800px) { body { flex-direction: column; } .menu { width: 100%; } }
+
+/* ---------- Barra superior, alertas y pie ---------- */
+.barra { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; padding: 12px 20px; background: #fff; border-radius: 10px; box-shadow: 0 1px 6px rgba(0,0,0,.12); }
+.barra strong { color: var(--negro); }
+.barra small { color: #777; }
+.alerta { margin: 0 0 10px; padding: 12px 16px; border-left: 5px solid var(--naranja); background: #fff6e8; border-radius: 6px; }
+.alerta.roja { border-left-color: #d33; background: #fdeaea; }
+.ingreso { color: var(--verde); font-weight: bold; }
+.gasto { color: #d33; font-weight: bold; }
+.pie { margin-top: 30px; text-align: center; color: #777; font-size: 13px; }

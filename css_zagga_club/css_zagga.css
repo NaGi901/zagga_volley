@@ -1,0 +1,124 @@
+/* Estilos de Iniciar sesión y Registrarse (efecto vidrio) */
+* { box-sizing: border-box; }
+
+.body-registro {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    background: radial-gradient(circle at 80% 10%, #f5c518 0%, #111 55%);
+}
+
+.contenedor-glass {
+    width: 380px;
+    max-width: 100%;
+    padding: 30px;
+    text-align: center;
+    color: #fff;
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 16px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(12px);
+}
+
+/* Recorta el logo en círculo (el archivo trae fondo claro alrededor) */
+.logo-formulario {
+    max-width: 150px;
+  width: 100%;
+  height: auto;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.contenedor-glass h2 {
+    margin: 30px 0 10px;
+}
+
+.campo {
+    margin-top: 16px;
+    text-align: left;
+}
+
+.campo label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.campo input,
+.campo select {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.btn-registrar {
+    width: 100%;
+    margin-top: 24px;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: #f5c518;
+    color: #111;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-registrar:hover {
+    background: #dcae0c;
+}
+
+.enlace-login {
+    margin: 20px 0 0;
+    font-size: 14px;
+}
+
+.enlace-login a {
+    color: #f5c518;
+}
+
+/* ---------- Carrusel de imágenes de fondo (solo CSS) ---------- */
+.carrusel-fondo {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+}
+
+/* capa oscura para que el formulario se lea bien */
+.carrusel-fondo::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45);
+}
+
+.slide {
+    position: absolute;
+    inset: 0;
+    background-size: cover;
+    background-position: center;
+    opacity: 0;
+    animation: fundido 24s infinite; /* 4 imágenes x 6 segundos */
+}
+
+.s1 { background-image: url("../imagenes_zagga/fondo1.jpg"); animation-delay: 0s; }
+.s2 { background-image: url("../imagenes_zagga/fondo2.jpg"); animation-delay: 6s; }
+.s3 { background-image: url("../imagenes_zagga/fondo3.jpg"); animation-delay: 12s; }
+.s4 { background-image: url("../imagenes_zagga/fondo4.jpg"); animation-delay: 18s; }
+
+@keyframes fundido {
+    0%   { opacity: 0; }
+    5%   { opacity: 1; }
+    25%  { opacity: 1; }
+    30%  { opacity: 0; }
+    100% { opacity: 0; }
+}
